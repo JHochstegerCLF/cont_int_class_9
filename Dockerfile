@@ -12,4 +12,6 @@ RUN npm run build
 
 RUN npm run prisma:generate
 
+EXPOSE 5000
+
 CMD ["npm", "run", "start"]
